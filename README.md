@@ -1,2 +1,2 @@
 # OpenMeteo
-Software citato nel libro Open Meteo
+Codice citato nel libro Open Meteo
